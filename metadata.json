@@ -1,0 +1,6 @@
+{
+  "name": "硕果AI",
+  "description": "硕果AI企业咨询报告生成Agent工作流程可视化控制舱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
